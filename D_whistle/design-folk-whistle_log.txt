@@ -1,0 +1,20 @@
+
+design-folk-whistle: \
+    --transpose 12 \
+    --tweak-emission 0.000e+00 \
+    --workers 1 \
+    --bore-scale 1.100 \
+    --tweak-gapextra 0.600 \
+    --tweak-boreless 0.300 \
+    D_whistle
+
+from /Users/lcff0614/whistle_twin
+
+demakein 1.1
+
+
+ started  1 July 2026  3:09 PM
+finished  1 July 2026  3:50 PM
+run time 0:41:45
+
+peak memory used 22724608 units

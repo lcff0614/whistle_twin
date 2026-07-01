@@ -1,0 +1,1030 @@
+{
+  "schema": "whistle_geometry_v0",
+  "unit": "mm",
+  "source": {
+    "tool": "Demakein",
+    "input_pickle": "D_whistle/data.pickle",
+    "note": "Demakein internal coordinate is x=0 at foot, x=length at mouthpiece. This JSON also provides x_from_labium coordinates."
+  },
+  "coordinate_system": {
+    "x_mm": "0 at labium / source side, positive toward foot end",
+    "demakein_x_mm": "0 at foot end, length at mouthpiece",
+    "conversion": "x_mm = length_mm - demakein_x_mm"
+  },
+  "body_physical_unpatched": {
+    "label": "physical_unpatched",
+    "length_mm": 264.679197886824,
+    "closed_top": false,
+    "inner_profile_points": [
+      {
+        "x_from_foot_mm": 264.679197886824,
+        "x_mm": 0.0,
+        "diameter_low_mm": 15.556349186104049,
+        "diameter_high_mm": 15.556349186104049,
+        "diameter_mm": 15.556349186104049,
+        "radius_mm": 7.778174593052024
+      },
+      {
+        "x_from_foot_mm": 254.08100093195273,
+        "x_mm": 10.59819695487127,
+        "diameter_low_mm": 15.556349186104049,
+        "diameter_high_mm": 15.556349186104049,
+        "diameter_mm": 15.556349186104049,
+        "radius_mm": 7.778174593052024
+      },
+      {
+        "x_from_foot_mm": 251.35331740243126,
+        "x_mm": 13.32588048439274,
+        "diameter_low_mm": 17.111984104714452,
+        "diameter_high_mm": 17.111984104714452,
+        "diameter_mm": 17.111984104714452,
+        "radius_mm": 8.555992052357226
+      },
+      {
+        "x_from_foot_mm": 239.9403824776386,
+        "x_mm": 24.738815409185406,
+        "diameter_low_mm": 17.111984104714452,
+        "diameter_high_mm": 17.111984104714452,
+        "diameter_mm": 17.111984104714452,
+        "radius_mm": 8.555992052357226
+      },
+      {
+        "x_from_foot_mm": 237.22640317200788,
+        "x_mm": 27.45279471481612,
+        "diameter_low_mm": 15.556349186104049,
+        "diameter_high_mm": 15.556349186104049,
+        "diameter_mm": 15.556349186104049,
+        "radius_mm": 7.778174593052024
+      },
+      {
+        "x_from_foot_mm": 81.78580705307614,
+        "x_mm": 182.89339083374784,
+        "diameter_low_mm": 10.889444430272833,
+        "diameter_high_mm": 10.889444430272833,
+        "diameter_mm": 10.889444430272833,
+        "radius_mm": 5.444722215136417
+      },
+      {
+        "x_from_foot_mm": 0.0,
+        "x_mm": 264.679197886824,
+        "diameter_low_mm": 10.889444430272833,
+        "diameter_high_mm": 10.889444430272833,
+        "diameter_mm": 10.889444430272833,
+        "radius_mm": 5.444722215136417
+      }
+    ],
+    "outer_profile_points": [
+      {
+        "x_from_foot_mm": 264.679197886824,
+        "x_mm": 0.0,
+        "diameter_low_mm": 24.890158697766477,
+        "diameter_high_mm": 24.890158697766477,
+        "diameter_mm": 24.890158697766477,
+        "radius_mm": 12.445079348883239
+      },
+      {
+        "x_from_foot_mm": 223.19364959100028,
+        "x_mm": 41.48554829582372,
+        "diameter_low_mm": 24.890158697766477,
+        "diameter_high_mm": 24.890158697766477,
+        "diameter_mm": 24.890158697766477,
+        "radius_mm": 12.445079348883239
+      },
+      {
+        "x_from_foot_mm": 129.6783860411159,
+        "x_mm": 135.00081184570809,
+        "diameter_low_mm": 21.778888860545667,
+        "diameter_high_mm": 21.778888860545667,
+        "diameter_mm": 21.778888860545667,
+        "radius_mm": 10.889444430272833
+      },
+      {
+        "x_from_foot_mm": 46.55436582663387,
+        "x_mm": 218.12483206019013,
+        "diameter_low_mm": 21.778888860545667,
+        "diameter_high_mm": 21.778888860545667,
+        "diameter_mm": 21.778888860545667,
+        "radius_mm": 10.889444430272833
+      },
+      {
+        "x_from_foot_mm": 40.64826118624588,
+        "x_mm": 224.0309367005781,
+        "diameter_low_mm": 21.84873423908237,
+        "diameter_high_mm": 21.84873423908237,
+        "diameter_mm": 21.84873423908237,
+        "radius_mm": 10.924367119541184
+      },
+      {
+        "x_from_foot_mm": 36.44522417862725,
+        "x_mm": 228.23397370819674,
+        "diameter_low_mm": 22.005186705397964,
+        "diameter_high_mm": 22.005186705397964,
+        "diameter_mm": 22.005186705397964,
+        "radius_mm": 11.002593352698982
+      },
+      {
+        "x_from_foot_mm": 32.996202280424946,
+        "x_mm": 231.68299560639906,
+        "diameter_low_mm": 22.22009785754186,
+        "diameter_high_mm": 22.22009785754186,
+        "diameter_mm": 22.22009785754186,
+        "radius_mm": 11.11004892877093
+      },
+      {
+        "x_from_foot_mm": 30.00086868988977,
+        "x_mm": 234.67832919693421,
+        "diameter_low_mm": 22.481701751084092,
+        "diameter_high_mm": 22.481701751084092,
+        "diameter_mm": 22.481701751084092,
+        "radius_mm": 11.240850875542046
+      },
+      {
+        "x_from_foot_mm": 27.31762476733787,
+        "x_mm": 237.36157311948614,
+        "diameter_low_mm": 22.783186597876792,
+        "diameter_high_mm": 22.783186597876792,
+        "diameter_mm": 22.783186597876792,
+        "radius_mm": 11.391593298938396
+      },
+      {
+        "x_from_foot_mm": 24.86632907288514,
+        "x_mm": 239.81286881393885,
+        "diameter_low_mm": 23.11999023253317,
+        "diameter_high_mm": 23.11999023253317,
+        "diameter_mm": 23.11999023253317,
+        "radius_mm": 11.559995116266585
+      },
+      {
+        "x_from_foot_mm": 22.59641431411393,
+        "x_mm": 242.08278357271007,
+        "diameter_low_mm": 23.488786759286484,
+        "diameter_high_mm": 23.488786759286484,
+        "diameter_mm": 23.488786759286484,
+        "radius_mm": 11.744393379643242
+      },
+      {
+        "x_from_foot_mm": 20.47356091256575,
+        "x_mm": 244.20563697425825,
+        "diameter_low_mm": 23.887012233145754,
+        "diameter_high_mm": 23.887012233145754,
+        "diameter_mm": 23.887012233145754,
+        "radius_mm": 11.943506116572877
+      },
+      {
+        "x_from_foot_mm": 18.473220596189698,
+        "x_mm": 246.2059772906343,
+        "diameter_low_mm": 24.31261003010941,
+        "diameter_high_mm": 24.31261003010941,
+        "diameter_mm": 24.31261003010941,
+        "radius_mm": 12.156305015054706
+      },
+      {
+        "x_from_foot_mm": 16.577122947259607,
+        "x_mm": 248.1020749395644,
+        "diameter_low_mm": 24.7638806625218,
+        "diameter_high_mm": 24.7638806625218,
+        "diameter_mm": 24.7638806625218,
+        "radius_mm": 12.3819403312609
+      },
+      {
+        "x_from_foot_mm": 14.771240074422602,
+        "x_mm": 249.9079578124014,
+        "diameter_low_mm": 25.239386870843603,
+        "diameter_high_mm": 25.239386870843603,
+        "diameter_mm": 25.239386870843603,
+        "radius_mm": 12.619693435421802
+      },
+      {
+        "x_from_foot_mm": 13.044528146508467,
+        "x_mm": 251.63466974031553,
+        "diameter_low_mm": 25.737890390928424,
+        "diameter_high_mm": 25.737890390928424,
+        "diameter_mm": 25.737890390928424,
+        "radius_mm": 12.868945195464212
+      },
+      {
+        "x_from_foot_mm": 11.388111491869193,
+        "x_mm": 253.29108639495482,
+        "diameter_low_mm": 26.258308024466764,
+        "diameter_high_mm": 26.258308024466764,
+        "diameter_mm": 26.258308024466764,
+        "radius_mm": 13.129154012233382
+      },
+      {
+        "x_from_foot_mm": 9.794732734612976,
+        "x_mm": 254.88446515221102,
+        "diameter_low_mm": 26.799680065112316,
+        "diameter_high_mm": 26.799680065112316,
+        "diameter_mm": 26.799680065112316,
+        "radius_mm": 13.399840032556158
+      },
+      {
+        "x_from_foot_mm": 8.258370067308443,
+        "x_mm": 256.4208278195156,
+        "diameter_low_mm": 27.361146957460992,
+        "diameter_high_mm": 27.361146957460992,
+        "diameter_mm": 27.361146957460992,
+        "radius_mm": 13.680573478730496
+      },
+      {
+        "x_from_foot_mm": 6.773963477900292,
+        "x_mm": 257.9052344089237,
+        "diameter_low_mm": 27.94193162854842,
+        "diameter_high_mm": 27.94193162854842,
+        "diameter_mm": 27.94193162854842,
+        "radius_mm": 13.97096581427421
+      },
+      {
+        "x_from_foot_mm": 5.337214268454381,
+        "x_mm": 259.3419836183696,
+        "diameter_low_mm": 28.54132584016651,
+        "diameter_high_mm": 28.54132584016651,
+        "diameter_mm": 28.54132584016651,
+        "radius_mm": 14.270662920083256
+      },
+      {
+        "x_from_foot_mm": 3.9444352276242407,
+        "x_mm": 260.73476265919976,
+        "diameter_low_mm": 29.15867946140452,
+        "diameter_high_mm": 29.15867946140452,
+        "diameter_mm": 29.15867946140452,
+        "radius_mm": 14.57933973070226
+      },
+      {
+        "x_from_foot_mm": 2.59243664499004,
+        "x_mm": 262.086761241834,
+        "diameter_low_mm": 29.793391907303032,
+        "diameter_high_mm": 29.793391907303032,
+        "diameter_mm": 29.793391907303032,
+        "radius_mm": 14.896695953651516
+      },
+      {
+        "x_from_foot_mm": 1.2784382166677555,
+        "x_mm": 263.4007596701562,
+        "diameter_low_mm": 30.444905214215538,
+        "diameter_high_mm": 30.444905214215538,
+        "diameter_mm": 30.444905214215538,
+        "radius_mm": 15.222452607107769
+      },
+      {
+        "x_from_foot_mm": 0.0,
+        "x_mm": 264.679197886824,
+        "diameter_low_mm": 31.112698372208097,
+        "diameter_high_mm": 31.112698372208097,
+        "diameter_mm": 31.112698372208097,
+        "radius_mm": 15.556349186104049
+      }
+    ],
+    "main_bore_segments": [
+      {
+        "x0_mm": 0.0,
+        "x1_mm": 10.59819695487127,
+        "diameter0_mm": 15.556349186104049,
+        "diameter1_mm": 15.556349186104049,
+        "radius0_mm": 7.778174593052024,
+        "radius1_mm": 7.778174593052024,
+        "area0_mm2": 190.06635554218255,
+        "area1_mm2": 190.06635554218255
+      },
+      {
+        "x0_mm": 10.59819695487127,
+        "x1_mm": 13.32588048439274,
+        "diameter0_mm": 15.556349186104049,
+        "diameter1_mm": 17.111984104714452,
+        "radius0_mm": 7.778174593052024,
+        "radius1_mm": 8.555992052357226,
+        "area0_mm2": 190.06635554218255,
+        "area1_mm2": 229.98029020604085
+      },
+      {
+        "x0_mm": 13.32588048439274,
+        "x1_mm": 24.738815409185406,
+        "diameter0_mm": 17.111984104714452,
+        "diameter1_mm": 17.111984104714452,
+        "radius0_mm": 8.555992052357226,
+        "radius1_mm": 8.555992052357226,
+        "area0_mm2": 229.98029020604085,
+        "area1_mm2": 229.98029020604085
+      },
+      {
+        "x0_mm": 24.738815409185406,
+        "x1_mm": 27.45279471481612,
+        "diameter0_mm": 17.111984104714452,
+        "diameter1_mm": 15.556349186104049,
+        "radius0_mm": 8.555992052357226,
+        "radius1_mm": 7.778174593052024,
+        "area0_mm2": 229.98029020604085,
+        "area1_mm2": 190.06635554218255
+      },
+      {
+        "x0_mm": 27.45279471481612,
+        "x1_mm": 182.89339083374784,
+        "diameter0_mm": 15.556349186104049,
+        "diameter1_mm": 10.889444430272833,
+        "radius0_mm": 7.778174593052024,
+        "radius1_mm": 5.444722215136417,
+        "area0_mm2": 190.06635554218255,
+        "area1_mm2": 93.13251421566945
+      },
+      {
+        "x0_mm": 182.89339083374784,
+        "x1_mm": 264.679197886824,
+        "diameter0_mm": 10.889444430272833,
+        "diameter1_mm": 10.889444430272833,
+        "radius0_mm": 5.444722215136417,
+        "radius1_mm": 5.444722215136417,
+        "area0_mm2": 93.13251421566945,
+        "area1_mm2": 93.13251421566945
+      }
+    ],
+    "toneholes": [
+      {
+        "demakein_index": 0,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 54.985840049384,
+        "x_inner_from_foot_mm": 54.985840049384,
+        "x_outer_from_labium_mm": 209.69335783744,
+        "x_inner_from_labium_mm": 209.69335783744,
+        "diameter_mm": 6.587148780421465,
+        "radius_mm": 3.2935743902107326,
+        "chimney_height_mm": 5.444722215136417,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 1,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 78.15595581087071,
+        "x_inner_from_foot_mm": 78.15595581087071,
+        "x_outer_from_labium_mm": 186.5232420759533,
+        "x_inner_from_labium_mm": 186.5232420759533,
+        "diameter_mm": 8.356981088740625,
+        "radius_mm": 4.178490544370312,
+        "chimney_height_mm": 5.444722215136418,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 2,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 99.16743075581955,
+        "x_inner_from_foot_mm": 99.16743075581955,
+        "x_outer_from_labium_mm": 165.51176713100443,
+        "x_inner_from_labium_mm": 165.51176713100443,
+        "diameter_mm": 4.734133176514898,
+        "radius_mm": 2.367066588257449,
+        "chimney_height_mm": 5.1837917235281115,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 3,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 116.68778791398776,
+        "x_inner_from_foot_mm": 116.68778791398776,
+        "x_outer_from_labium_mm": 147.99140997283624,
+        "x_inner_from_labium_mm": 147.99140997283624,
+        "diameter_mm": 7.526766013498028,
+        "radius_mm": 3.763383006749014,
+        "chimney_height_mm": 4.92077858478939,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 4,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 134.90226842764923,
+        "x_inner_from_foot_mm": 134.90226842764923,
+        "x_outer_from_labium_mm": 129.77692945917477,
+        "x_inner_from_labium_mm": 129.77692945917477,
+        "diameter_mm": 8.29621812437811,
+        "radius_mm": 4.148109062189055,
+        "chimney_height_mm": 4.734245122663422,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 5,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 154.83934174043125,
+        "x_inner_from_foot_mm": 154.83934174043125,
+        "x_outer_from_labium_mm": 109.83985614639275,
+        "x_inner_from_labium_mm": 109.83985614639275,
+        "diameter_mm": 7.963903004072938,
+        "radius_mm": 3.981951502036469,
+        "chimney_height_mm": 4.76660760948082,
+        "angle_deg": 0.0
+      }
+    ]
+  },
+  "body_acoustic_patched": {
+    "label": "acoustic_patched_used_by_demakein",
+    "length_mm": 266.42480108227323,
+    "closed_top": false,
+    "inner_profile_points": [
+      {
+        "x_from_foot_mm": 266.42480108227323,
+        "x_mm": 0.0,
+        "diameter_low_mm": 6.798425955608138,
+        "diameter_high_mm": 6.798425955608138,
+        "diameter_mm": 6.798425955608138,
+        "radius_mm": 3.399212977804069
+      },
+      {
+        "x_from_foot_mm": 260.01229313099276,
+        "x_mm": 6.412507951280475,
+        "diameter_low_mm": 15.556349186104049,
+        "diameter_high_mm": 6.798425955608138,
+        "diameter_mm": 11.177387570856094,
+        "radius_mm": 5.588693785428047
+      },
+      {
+        "x_from_foot_mm": 254.08100093195273,
+        "x_mm": 12.343800150320504,
+        "diameter_low_mm": 15.556349186104049,
+        "diameter_high_mm": 15.556349186104049,
+        "diameter_mm": 15.556349186104049,
+        "radius_mm": 7.778174593052024
+      },
+      {
+        "x_from_foot_mm": 251.35331740243126,
+        "x_mm": 15.071483679841975,
+        "diameter_low_mm": 17.111984104714452,
+        "diameter_high_mm": 17.111984104714452,
+        "diameter_mm": 17.111984104714452,
+        "radius_mm": 8.555992052357226
+      },
+      {
+        "x_from_foot_mm": 239.9403824776386,
+        "x_mm": 26.48441860463464,
+        "diameter_low_mm": 17.111984104714452,
+        "diameter_high_mm": 17.111984104714452,
+        "diameter_mm": 17.111984104714452,
+        "radius_mm": 8.555992052357226
+      },
+      {
+        "x_from_foot_mm": 237.22640317200788,
+        "x_mm": 29.198397910265356,
+        "diameter_low_mm": 15.556349186104049,
+        "diameter_high_mm": 15.556349186104049,
+        "diameter_mm": 15.556349186104049,
+        "radius_mm": 7.778174593052024
+      },
+      {
+        "x_from_foot_mm": 81.78580705307614,
+        "x_mm": 184.63899402919708,
+        "diameter_low_mm": 10.889444430272833,
+        "diameter_high_mm": 10.889444430272833,
+        "diameter_mm": 10.889444430272833,
+        "radius_mm": 5.444722215136417
+      },
+      {
+        "x_from_foot_mm": 0.0,
+        "x_mm": 266.42480108227323,
+        "diameter_low_mm": 10.889444430272833,
+        "diameter_high_mm": 10.889444430272833,
+        "diameter_mm": 10.889444430272833,
+        "radius_mm": 5.444722215136417
+      }
+    ],
+    "outer_profile_points": [
+      {
+        "x_from_foot_mm": 264.679197886824,
+        "x_mm": 1.7456031954492346,
+        "diameter_low_mm": 24.890158697766477,
+        "diameter_high_mm": 24.890158697766477,
+        "diameter_mm": 24.890158697766477,
+        "radius_mm": 12.445079348883239
+      },
+      {
+        "x_from_foot_mm": 223.19364959100028,
+        "x_mm": 43.23115149127295,
+        "diameter_low_mm": 24.890158697766477,
+        "diameter_high_mm": 24.890158697766477,
+        "diameter_mm": 24.890158697766477,
+        "radius_mm": 12.445079348883239
+      },
+      {
+        "x_from_foot_mm": 129.6783860411159,
+        "x_mm": 136.74641504115732,
+        "diameter_low_mm": 21.778888860545667,
+        "diameter_high_mm": 21.778888860545667,
+        "diameter_mm": 21.778888860545667,
+        "radius_mm": 10.889444430272833
+      },
+      {
+        "x_from_foot_mm": 46.55436582663387,
+        "x_mm": 219.87043525563936,
+        "diameter_low_mm": 21.778888860545667,
+        "diameter_high_mm": 21.778888860545667,
+        "diameter_mm": 21.778888860545667,
+        "radius_mm": 10.889444430272833
+      },
+      {
+        "x_from_foot_mm": 40.64826118624588,
+        "x_mm": 225.77653989602734,
+        "diameter_low_mm": 21.84873423908237,
+        "diameter_high_mm": 21.84873423908237,
+        "diameter_mm": 21.84873423908237,
+        "radius_mm": 10.924367119541184
+      },
+      {
+        "x_from_foot_mm": 36.44522417862725,
+        "x_mm": 229.97957690364598,
+        "diameter_low_mm": 22.005186705397964,
+        "diameter_high_mm": 22.005186705397964,
+        "diameter_mm": 22.005186705397964,
+        "radius_mm": 11.002593352698982
+      },
+      {
+        "x_from_foot_mm": 32.996202280424946,
+        "x_mm": 233.4285988018483,
+        "diameter_low_mm": 22.22009785754186,
+        "diameter_high_mm": 22.22009785754186,
+        "diameter_mm": 22.22009785754186,
+        "radius_mm": 11.11004892877093
+      },
+      {
+        "x_from_foot_mm": 30.00086868988977,
+        "x_mm": 236.42393239238345,
+        "diameter_low_mm": 22.481701751084092,
+        "diameter_high_mm": 22.481701751084092,
+        "diameter_mm": 22.481701751084092,
+        "radius_mm": 11.240850875542046
+      },
+      {
+        "x_from_foot_mm": 27.31762476733787,
+        "x_mm": 239.10717631493537,
+        "diameter_low_mm": 22.783186597876792,
+        "diameter_high_mm": 22.783186597876792,
+        "diameter_mm": 22.783186597876792,
+        "radius_mm": 11.391593298938396
+      },
+      {
+        "x_from_foot_mm": 24.86632907288514,
+        "x_mm": 241.55847200938808,
+        "diameter_low_mm": 23.11999023253317,
+        "diameter_high_mm": 23.11999023253317,
+        "diameter_mm": 23.11999023253317,
+        "radius_mm": 11.559995116266585
+      },
+      {
+        "x_from_foot_mm": 22.59641431411393,
+        "x_mm": 243.8283867681593,
+        "diameter_low_mm": 23.488786759286484,
+        "diameter_high_mm": 23.488786759286484,
+        "diameter_mm": 23.488786759286484,
+        "radius_mm": 11.744393379643242
+      },
+      {
+        "x_from_foot_mm": 20.47356091256575,
+        "x_mm": 245.9512401697075,
+        "diameter_low_mm": 23.887012233145754,
+        "diameter_high_mm": 23.887012233145754,
+        "diameter_mm": 23.887012233145754,
+        "radius_mm": 11.943506116572877
+      },
+      {
+        "x_from_foot_mm": 18.473220596189698,
+        "x_mm": 247.95158048608354,
+        "diameter_low_mm": 24.31261003010941,
+        "diameter_high_mm": 24.31261003010941,
+        "diameter_mm": 24.31261003010941,
+        "radius_mm": 12.156305015054706
+      },
+      {
+        "x_from_foot_mm": 16.577122947259607,
+        "x_mm": 249.84767813501364,
+        "diameter_low_mm": 24.7638806625218,
+        "diameter_high_mm": 24.7638806625218,
+        "diameter_mm": 24.7638806625218,
+        "radius_mm": 12.3819403312609
+      },
+      {
+        "x_from_foot_mm": 14.771240074422602,
+        "x_mm": 251.65356100785064,
+        "diameter_low_mm": 25.239386870843603,
+        "diameter_high_mm": 25.239386870843603,
+        "diameter_mm": 25.239386870843603,
+        "radius_mm": 12.619693435421802
+      },
+      {
+        "x_from_foot_mm": 13.044528146508467,
+        "x_mm": 253.38027293576476,
+        "diameter_low_mm": 25.737890390928424,
+        "diameter_high_mm": 25.737890390928424,
+        "diameter_mm": 25.737890390928424,
+        "radius_mm": 12.868945195464212
+      },
+      {
+        "x_from_foot_mm": 11.388111491869193,
+        "x_mm": 255.03668959040405,
+        "diameter_low_mm": 26.258308024466764,
+        "diameter_high_mm": 26.258308024466764,
+        "diameter_mm": 26.258308024466764,
+        "radius_mm": 13.129154012233382
+      },
+      {
+        "x_from_foot_mm": 9.794732734612976,
+        "x_mm": 256.63006834766026,
+        "diameter_low_mm": 26.799680065112316,
+        "diameter_high_mm": 26.799680065112316,
+        "diameter_mm": 26.799680065112316,
+        "radius_mm": 13.399840032556158
+      },
+      {
+        "x_from_foot_mm": 8.258370067308443,
+        "x_mm": 258.1664310149648,
+        "diameter_low_mm": 27.361146957460992,
+        "diameter_high_mm": 27.361146957460992,
+        "diameter_mm": 27.361146957460992,
+        "radius_mm": 13.680573478730496
+      },
+      {
+        "x_from_foot_mm": 6.773963477900292,
+        "x_mm": 259.65083760437295,
+        "diameter_low_mm": 27.94193162854842,
+        "diameter_high_mm": 27.94193162854842,
+        "diameter_mm": 27.94193162854842,
+        "radius_mm": 13.97096581427421
+      },
+      {
+        "x_from_foot_mm": 5.337214268454381,
+        "x_mm": 261.08758681381886,
+        "diameter_low_mm": 28.54132584016651,
+        "diameter_high_mm": 28.54132584016651,
+        "diameter_mm": 28.54132584016651,
+        "radius_mm": 14.270662920083256
+      },
+      {
+        "x_from_foot_mm": 3.9444352276242407,
+        "x_mm": 262.480365854649,
+        "diameter_low_mm": 29.15867946140452,
+        "diameter_high_mm": 29.15867946140452,
+        "diameter_mm": 29.15867946140452,
+        "radius_mm": 14.57933973070226
+      },
+      {
+        "x_from_foot_mm": 2.59243664499004,
+        "x_mm": 263.8323644372832,
+        "diameter_low_mm": 29.793391907303032,
+        "diameter_high_mm": 29.793391907303032,
+        "diameter_mm": 29.793391907303032,
+        "radius_mm": 14.896695953651516
+      },
+      {
+        "x_from_foot_mm": 1.2784382166677555,
+        "x_mm": 265.14636286560545,
+        "diameter_low_mm": 30.444905214215538,
+        "diameter_high_mm": 30.444905214215538,
+        "diameter_mm": 30.444905214215538,
+        "radius_mm": 15.222452607107769
+      },
+      {
+        "x_from_foot_mm": 0.0,
+        "x_mm": 266.42480108227323,
+        "diameter_low_mm": 31.112698372208097,
+        "diameter_high_mm": 31.112698372208097,
+        "diameter_mm": 31.112698372208097,
+        "radius_mm": 15.556349186104049
+      }
+    ],
+    "main_bore_segments": [
+      {
+        "x0_mm": 0.0,
+        "x1_mm": 6.412507951280475,
+        "diameter0_mm": 6.798425955608138,
+        "diameter1_mm": 11.177387570856094,
+        "radius0_mm": 3.399212977804069,
+        "radius1_mm": 5.588693785428047,
+        "area0_mm2": 36.30000000000002,
+        "area1_mm2": 98.1229285767392
+      },
+      {
+        "x0_mm": 6.412507951280475,
+        "x1_mm": 12.343800150320504,
+        "diameter0_mm": 11.177387570856094,
+        "diameter1_mm": 15.556349186104049,
+        "radius0_mm": 5.588693785428047,
+        "radius1_mm": 7.778174593052024,
+        "area0_mm2": 98.1229285767392,
+        "area1_mm2": 190.06635554218255
+      },
+      {
+        "x0_mm": 12.343800150320504,
+        "x1_mm": 15.071483679841975,
+        "diameter0_mm": 15.556349186104049,
+        "diameter1_mm": 17.111984104714452,
+        "radius0_mm": 7.778174593052024,
+        "radius1_mm": 8.555992052357226,
+        "area0_mm2": 190.06635554218255,
+        "area1_mm2": 229.98029020604085
+      },
+      {
+        "x0_mm": 15.071483679841975,
+        "x1_mm": 26.48441860463464,
+        "diameter0_mm": 17.111984104714452,
+        "diameter1_mm": 17.111984104714452,
+        "radius0_mm": 8.555992052357226,
+        "radius1_mm": 8.555992052357226,
+        "area0_mm2": 229.98029020604085,
+        "area1_mm2": 229.98029020604085
+      },
+      {
+        "x0_mm": 26.48441860463464,
+        "x1_mm": 29.198397910265356,
+        "diameter0_mm": 17.111984104714452,
+        "diameter1_mm": 15.556349186104049,
+        "radius0_mm": 8.555992052357226,
+        "radius1_mm": 7.778174593052024,
+        "area0_mm2": 229.98029020604085,
+        "area1_mm2": 190.06635554218255
+      },
+      {
+        "x0_mm": 29.198397910265356,
+        "x1_mm": 184.63899402919708,
+        "diameter0_mm": 15.556349186104049,
+        "diameter1_mm": 10.889444430272833,
+        "radius0_mm": 7.778174593052024,
+        "radius1_mm": 5.444722215136417,
+        "area0_mm2": 190.06635554218255,
+        "area1_mm2": 93.13251421566945
+      },
+      {
+        "x0_mm": 184.63899402919708,
+        "x1_mm": 266.42480108227323,
+        "diameter0_mm": 10.889444430272833,
+        "diameter1_mm": 10.889444430272833,
+        "radius0_mm": 5.444722215136417,
+        "radius1_mm": 5.444722215136417,
+        "area0_mm2": 93.13251421566945,
+        "area1_mm2": 93.13251421566945
+      }
+    ],
+    "toneholes": [
+      {
+        "demakein_index": 0,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 54.985840049384,
+        "x_inner_from_foot_mm": 54.985840049384,
+        "x_outer_from_labium_mm": 211.43896103288924,
+        "x_inner_from_labium_mm": 211.43896103288924,
+        "diameter_mm": 6.587148780421465,
+        "radius_mm": 3.2935743902107326,
+        "chimney_height_mm": 5.444722215136417,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 1,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 78.15595581087071,
+        "x_inner_from_foot_mm": 78.15595581087071,
+        "x_outer_from_labium_mm": 188.26884527140254,
+        "x_inner_from_labium_mm": 188.26884527140254,
+        "diameter_mm": 8.356981088740625,
+        "radius_mm": 4.178490544370312,
+        "chimney_height_mm": 5.444722215136418,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 2,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 99.16743075581955,
+        "x_inner_from_foot_mm": 99.16743075581955,
+        "x_outer_from_labium_mm": 167.25737032645367,
+        "x_inner_from_labium_mm": 167.25737032645367,
+        "diameter_mm": 4.734133176514898,
+        "radius_mm": 2.367066588257449,
+        "chimney_height_mm": 5.1837917235281115,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 3,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 116.68778791398776,
+        "x_inner_from_foot_mm": 116.68778791398776,
+        "x_outer_from_labium_mm": 149.73701316828547,
+        "x_inner_from_labium_mm": 149.73701316828547,
+        "diameter_mm": 7.526766013498028,
+        "radius_mm": 3.763383006749014,
+        "chimney_height_mm": 4.92077858478939,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 4,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 134.90226842764923,
+        "x_inner_from_foot_mm": 134.90226842764923,
+        "x_outer_from_labium_mm": 131.522532654624,
+        "x_inner_from_labium_mm": 131.522532654624,
+        "diameter_mm": 8.29621812437811,
+        "radius_mm": 4.148109062189055,
+        "chimney_height_mm": 4.734245122663422,
+        "angle_deg": 0.0
+      },
+      {
+        "demakein_index": 5,
+        "note": "Demakein index 0 is the bottom / foot-most hole",
+        "x_outer_from_foot_mm": 154.83934174043125,
+        "x_inner_from_foot_mm": 154.83934174043125,
+        "x_outer_from_labium_mm": 111.58545934184198,
+        "x_inner_from_labium_mm": 111.58545934184198,
+        "diameter_mm": 7.963903004072938,
+        "radius_mm": 3.981951502036469,
+        "chimney_height_mm": 4.76660760948082,
+        "angle_deg": 0.0
+      }
+    ]
+  },
+  "mouthpiece_initial_guess": {
+    "source": "Demakein Make_whistle_head initial guess",
+    "bore_diameter_mm": 15.556349186104049,
+    "outside_diameter_mm": 24.890158697766477,
+    "gap_width_ratio": 0.6,
+    "gap_length_ratio": 0.25,
+    "windway_height_h_mm_initial": 2.0,
+    "windway_width_b_mm_initial": 9.333809511662428,
+    "flue_to_labium_W_mm_initial": 3.889087296526012,
+    "effective_gap_diameter_mm": 6.798425955608138,
+    "effective_gap_height_mm": 4.666904755831214,
+    "labium_offset_y0_mm_initial": 0.0,
+    "comment": "Use these as jet-drive initial values only. For real tone matching, h, W, b and y0 should be fitted or measured."
+  },
+  "fingerings": [
+    {
+      "note": "D4",
+      "closed_by_demakein_index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "E4",
+      "closed_by_demakein_index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "F#4",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "G4",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "A4",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "B4",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "C5",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "C#5",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "D5",
+      "closed_by_demakein_index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "E5",
+      "closed_by_demakein_index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "F#5",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "G5",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "A5",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "B5",
+      "closed_by_demakein_index": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    },
+    {
+      "note": "D6",
+      "closed_by_demakein_index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "comment": "1 = closed, 0 = open, order is bottom/foot-most hole to top hole"
+    }
+  ]
+}
